@@ -1,4 +1,4 @@
-# Fields definitions
+# Authorization
 
 
 ## Share
@@ -9,6 +9,8 @@
 | `id` | Entity id | any `string` | `foobar` |
 | `capability` | Capability | one of `string`: <br/>`view` Viewer<br/>`manage` Manager<br/>`own` Owner | `view` |
 
+
+# Streams
 
 ## Stream-Rule
 
